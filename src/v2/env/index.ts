@@ -3,7 +3,7 @@ import { z } from 'zod'
 
 const envSchema = z.object({
     NODE_ENV: z.enum(['development', 'test', 'production']).default('development'),
-    DATABASE_URL: z.string(),
+    DATABASE_URL: z.string().default(''),
     PORT: z.number().default(3000)
 })
 
